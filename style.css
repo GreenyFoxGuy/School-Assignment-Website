@@ -91,6 +91,10 @@ body {
     grid-row-end: 3;
     font-size: 140%;
 }
+.content__image {
+    width: 80%;
+    height: auto;
+}
 .highlight {
     color: #00f7dc;
 }
